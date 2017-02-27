@@ -1,0 +1,2 @@
+For this week I stared learning about blender and all the basic tools. We haven't got combat animation or any Hitbox system in our games yet but we did manage to get a different level change, better animation and few bug fix. We manage to get music in our games and also the sound effects too. We are kind the off just jumping around with our project right but we are still on track if we are lucky we can publish this game for free game.
+![](https://github.com/arrowhead422/Senior-Project/blob/master/week4.PNG)
