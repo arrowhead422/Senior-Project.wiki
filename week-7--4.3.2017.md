@@ -1,0 +1,3 @@
+This week we are back on what we doing last week. Alex is working the map and I'm coding the enemy Ai. Right now I'm using other model as our enemy for now, just finish how a normal enemy would function but just not following the player( pain in the butt). This week Alexis finish his mansion designing and successfully put it on unity and with the day night cycle our game is about half way finish. For next week I was think maybe we can do a introduction page like the star war and maybe buying some sound effects for the environment and the sound track.
+![](https://github.com/arrowhead422/Senior-Project/blob/master/week%207(1).PNG) 
+![](https://github.com/arrowhead422/Senior-Project/blob/master/week%207(2).PNG)
