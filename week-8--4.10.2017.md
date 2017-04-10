@@ -1,0 +1,3 @@
+All for this whole week was hell week for me I had to practice and perform for the school musical so I didn't have much time to do my homework or my app work. I only manage to finish hide cursor when game the starts and I think thats about what I did. Alexis finish even more town texture and adding new scene for different levels, For next week I have to start working harder cause I am one week behind my schedule for our project. BTW the show was called "Bye Bye Birdie".
+
+![](https://github.com/arrowhead422/Senior-Project/blob/master/week%208%20bye%20bye%20birdie.jpg) 
