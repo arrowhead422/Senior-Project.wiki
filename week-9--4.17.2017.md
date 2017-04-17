@@ -1,0 +1,3 @@
+Alright for this week we are back on track with few more buildings.I manage to finish the dialogue system and staring to look into basic intro of our games. Alexis is still continuing at finish up the town and also some new area base on the games, we though now since we only have about a month left so we just have to finish the town first than other area for later. For next week I really really really need to put the enemy in to the game for sure ( is not the cabbage yet), and maybe a new texture for the building.
+![](https://github.com/arrowhead422/Senior-Project/blob/master/week9.PNG)
+https://github.com/arrowhead422/Senior-Project/blob/master/week9(2).PNG
