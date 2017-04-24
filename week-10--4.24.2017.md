@@ -1,0 +1,2 @@
+For some miracle I finally manage to finish my enemy script and created a new low poly graveyard scene for our game. I think for the new few week we are going full on low poly for our game, if we are going low poly our game can run much smoother and overheating. I bought some graveyard assets from the store to save our time for Alexis so he can focus on the town, and the NPC model. For next week we are just going to polish our with all new low poly, enemy, NPC and a unity introduction for our game.
+![](https://github.com/arrowhead422/Senior-Project/blob/master/week%2010.PNG)
